@@ -1,0 +1,1 @@
+This [repository](https://github.com/giteshk/registry-cloudbuild-sample) contains a sample of how to use Cloud Build to deploy API information to the API hub.
